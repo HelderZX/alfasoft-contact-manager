@@ -28,7 +28,7 @@
             @endif
 
             <!-- Page Content -->
-            <main>
+            <main class="py-12 max-w-7xl mx-auto sm:px-6 lg:px-8">
                 {{ $slot }}
             </main>
         </div>

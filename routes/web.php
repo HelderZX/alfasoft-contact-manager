@@ -28,11 +28,10 @@ Route::middleware('auth')->group(function () {
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 
-    Route::resource('contacts', ContactController::class)->except(['index', 'show']);
+    Route::resource('contacts', ContactController::class)->except(['index']);
 });
 
 Route::get('/contacts', [ContactController::class, 'index'])->name('contacts.index');
-Route::get('/contacts/{contact}', [ContactController::class, 'show'])->name('contacts.show');
 
 
 require __DIR__.'/auth.php';
