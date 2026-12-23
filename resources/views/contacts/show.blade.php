@@ -22,8 +22,17 @@
     </x-slot>
     <div class="p-4 sm:p-8 bg-white shadow sm:rounded-lg">
         <div class="max-w">
+            <x-input-label>
+                {{ __('Name') }}
+            </x-input-label>
             <x-text-input id="name" name="name" type="text" class="mt-1 block w-full" value="{{ $contact->name }}" disabled />
+            <x-input-label class="mt-4">
+                {{ __('Email') }}
+            </x-input-label>
             <x-text-input id="email" name="email" type="email" class="mt-1 block w-full" value="{{ $contact->email }}" disabled />
+            <x-input-label class="mt-4">
+                {{ __('Phone') }}
+            </x-input-label>
             <x-text-input id="phone" name="phone" type="text" class="mt-1 block w-full" value="{{ $contact->phone }}" disabled />
         </div>
     </div>
